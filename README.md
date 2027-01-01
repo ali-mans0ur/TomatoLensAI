@@ -14,6 +14,7 @@ Evaluated on a fully held-out, class-stratified test set:
 | Test images | 1,336 |
 | Classes | 11 |
 
+![Confusion matrix](docs/images/confusion-matrix.png)
 
 ## Dataset
 
@@ -27,6 +28,7 @@ Evaluated on a fully held-out, class-stratified test set:
 
 Classes: Bacterial spot, Early blight, Late blight, Leaf mold, Septoria leaf spot, Spider mites (two-spotted), Target spot, Tomato yellow leaf curl virus, Tomato mosaic virus, Powdery mildew, and Healthy.
 
+![Class distribution](docs/images/class-distribution.png)
 
 ## Approach
 
@@ -35,12 +37,14 @@ Classes: Bacterial spot, Early blight, Late blight, Leaf mold, Septoria leaf spo
 - Evaluated with top-1/top-5 accuracy, balanced accuracy, a confusion matrix, and per-class metrics.
 - Exported the trained checkpoint to LiteRT/TFLite for on-device mobile inference.
 
+![Training loss](docs/images/training-loss.png)
 
 ## Repository Structure
 
 ```
 ml/     Training and evaluation notebook + Python requirements
 app/    Flutter Android app (camera/gallery, on-device inference)
+docs/   Result plots used in this README
 ```
 
 ## Run the Notebook
@@ -55,7 +59,7 @@ The notebook downloads the dataset from Kaggle, prepares the splits, trains the 
 
 ## Run the App
 
-See [app/README.md](app/README.md) for model export, Android setup, and build instructions. In short: export `tomato_leaf_disease.tflite` into `app/assets/models/`, then `flutter pub get` and `flutter run`.
+See [app/README.md](app/README.md) for build instructions. The trained model is already bundled at `app/assets/models/tomato_leaf_disease.tflite`, so in short: `cd app`, `flutter pub get`, then `flutter run`.
 
 The app shows the top prediction with its confidence plus up to four alternative class scores. It is a whole-image classifier, so it reports one class for the photo and does not draw bounding boxes.
 
