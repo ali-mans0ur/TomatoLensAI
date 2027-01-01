@@ -1,0 +1,9 @@
+ultralytics
+kagglehub
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+pyyaml

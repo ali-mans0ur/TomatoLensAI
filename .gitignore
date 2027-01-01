@@ -1,0 +1,36 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Datasets and model weights (link the dataset; export the model from the notebook)
+data/
+datasets/
+*.pt
+*.pth
+*.onnx
+runs/
+# Exception: the bundled mobile model ships with the app
+!app/assets/models/*.tflite
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/doc/api/
+app/build/
+app/android/app/debug
+app/android/app/profile
+app/android/app/release
+
+# IDE / OS
+*.iml
+*.ipr
+*.iws
+.idea/
+.DS_Store
+*.log
