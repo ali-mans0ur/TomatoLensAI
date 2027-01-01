@@ -34,3 +34,11 @@ app/android/app/release
 .idea/
 .DS_Store
 *.log
+
+# Android build caches / local config
+.gradle/
+.kotlin/
+local.properties
+key.properties
+**/*.keystore
+**/*.jks
